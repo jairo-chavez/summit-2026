@@ -1,0 +1,108 @@
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Interfacultades (UNHEVAL)",
+      "requisitos": [
+        "Los equipos deben estar formados por 4 estudiantes de la misma carrera en la UNHEVAL.",
+        "Un estudiante no puede pertenecer a más de un equipo.",
+        "No pueden participar ganadores de ediciones 2023-2024 ni personas sancionadas previamente."
+      ],
+      "basesUrl": "https://drive.google.com/file/d/1-801ciSoHhcrcm54wFW3L01VXguIQTNk/view",
+      "inscripcionUrl": "#"
+    },
+    {
+      "id": 2,
+      "nombre": "Interuniversidades e Institutos",
+      "requisitos": [
+        "Los equipos deben estar integrados por 4 participantes.",
+        "Todos los integrantes deben pertenecer a la misma universidad o instituto participante.",
+        "Ningún estudiante puede formar parte de más de un equipo."
+      ],
+      "basesUrl": "https://drive.google.com/file/d/19k_uhoHQJa00I5Cj9fFcDE6igWLzxh5U/view",
+      "inscripcionUrl": "#"
+    },
+    {
+      "id": 3,
+      "nombre": "Intercolegios",
+      "requisitos": [
+        "Los participantes deben ser estudiantes de secundaria y formar equipos de 4 integrantes.",
+        "Cada institución (pública o privada) puede inscribir hasta 1 equipo.",
+        "Cada equipo debe contar con un profesor tutor."
+      ],
+      "basesUrl": "https://drive.google.com/file/d/1wBlEsID7rrHcHnIj1_nlO_HQcA9gOwX-/view",
+      "inscripcionUrl": "#"
+    }
+  ],
+  "premios": [
+    {
+      "id": 1,
+      "categoria": "Interfacultades",
+      "institucion": "Gallardete y resolución de reconocimiento.",
+      "estudiantes": [
+        { "lugar": "1er lugar", "premio": "Tablet + suscripción de 1 mes en Platzi o MayuGo" },
+        { "lugar": "2do lugar", "premio": "Audífono gamer + suscripción de 1 mes en Platzi o MayuGo" },
+        { "lugar": "3er lugar", "premio": "Disco duro 1TB + suscripción de 1 mes en Platzi o MayuGo" },
+        { "lugar": "4to lugar", "premio": "Premio sorpresa + suscripción de 1 mes en Platzi o MayuGo" }
+      ]
+    },
+    {
+      "id": 2,
+      "categoria": "Interuniversidades e Institutos",
+      "institucion": "Gallardete y resolución de reconocimiento.",
+      "estudiantes": [
+        { "lugar": "1er lugar", "premio": "Tablet + suscripción de 1 mes en Platzi o MayuGo" },
+        { "lugar": "2do lugar", "premio": "Disco duro 1TB + USB + suscripción de 1 mes en Platzi o MayuGo" },
+        { "lugar": "3er lugar", "premio": "Audífono + suscripción de 1 mes en Platzi o MayuGo" },
+        { "lugar": "4to lugar", "premio": "Premio sorpresa + suscripción de 1 mes en Platzi o MayuGo" }
+      ]
+    },
+    {
+      "id": 3,
+      "categoria": "Intercolegios",
+      "institucion": "Gallardete y resolución de reconocimiento, impresoras para los dos primeros puestos.",
+      "estudiantes": [
+        { "lugar": "1er lugar", "premio": "Tablet + Beca completa CETRO COMPUTRONIC + suscripción de 1 mes en Platzi o MayuGo" },
+        { "lugar": "2do lugar", "premio": "Auriculares gamer + 1/2 Beca CETRO COMPUTRONIC + suscripción de 1 mes en Platzi o MayuGo" },
+        { "lugar": "3er lugar", "premio": "Auricular + 1/2 Beca CETRO COMPUTRONIC + suscripción de 1 mes en Platzi o MayuGo" },
+        { "lugar": "4to lugar", "premio": "Premio sorpresa + suscripción de 1 mes en Platzi o MayuGo" }
+      ]
+    }
+  ],
+  "proceso": [
+    {
+      "id": 1,
+      "paso": "Rondas de eliminación",
+      "detalles": [
+        "Categoría Interfacultades: Mayo a Junio",
+        "Categoría Intercolegios: Junio a Julio",
+        "Categoría Interuniversidades e Institutos: Junio a Julio"
+      ]
+    },
+    {
+      "id": 2,
+      "paso": "Semifinal",
+      "detalles": [
+        "Categoría Intercolegios: 08 de Septiembre",
+        "Categoría Interfacultades: 09 de Septiembre",
+        "Categoría Interuniversidades e Institutos: 10 de Septiembre"
+      ]
+    },
+    {
+      "id": 3,
+      "paso": "Final",
+      "detalles": [
+        "Categoría Intercolegios: 15 de Septiembre",
+        "Categoría Interfacultades: 16 de Septiembre",
+        "Categoría Interuniversidades e Institutos: 17 de Septiembre"
+      ]
+    },
+    {
+      "id": 4,
+      "paso": "Premiación",
+      "detalles": [
+        "Ceremonia oficial de premiación para todas las categorías."
+      ]
+    }
+  ]
+}

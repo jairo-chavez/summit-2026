@@ -1,0 +1,165 @@
+[
+  {
+    "id": 1,
+    "dia": "Día 1",
+    "fecha": "Lunes 19 de Junio",
+    "actividades": [
+      {
+        "id": 101,
+        "titulo": "Apertura oficial del Startup Summit",
+        "tipo": "conferencia",
+        "horario": "09:00 - 10:00",
+        "descripcion": "Bienvenida oficial al Startup Summit. Presentación del ecosistema emprendedor de Huánuco y los objetivos del evento.",
+        "speaker": "Por confirmar",
+        "modalidad": "presencial",
+        "linkVirtual": null,
+        "ubicacion": "Auditorio Principal - Huánuco",
+        "lat": -9.9306,
+        "lng": -76.2422,
+        "cupos": 200,
+        "cuposDisponibles": 150
+      },
+      {
+        "id": 102,
+        "titulo": "Tendencias en Startups Latinoamérica 2026",
+        "tipo": "conferencia",
+        "horario": "10:30 - 11:30",
+        "descripcion": "Un recorrido por las tendencias más importantes del ecosistema startup en Latinoamérica y cómo Huánuco puede posicionarse.",
+        "speaker": "Por confirmar",
+        "modalidad": "híbrido",
+        "linkVirtual": "https://meet.google.com/placeholder",
+        "ubicacion": "Auditorio Principal - Huánuco",
+        "lat": -9.9306,
+        "lng": -76.2422,
+        "cupos": 200,
+        "cuposDisponibles": 80
+      },
+      {
+        "id": 103,
+        "titulo": "Taller: Validación de ideas de negocio",
+        "tipo": "taller",
+        "horario": "12:00 - 14:00",
+        "descripcion": "Aprende a validar tu idea de negocio usando metodologías ágiles. Sesión práctica con ejercicios en equipo.",
+        "speaker": "Por confirmar",
+        "modalidad": "presencial",
+        "linkVirtual": null,
+        "ubicacion": "Sala de Talleres A - Huánuco",
+        "lat": -9.9306,
+        "lng": -76.2422,
+        "cupos": 50,
+        "cuposDisponibles": 20
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "dia": "Día 2",
+    "fecha": "Martes 20 de Junio",
+    "actividades": [
+      {
+        "id": 201,
+        "titulo": "Panel: Financiamiento para Startups",
+        "tipo": "panel",
+        "horario": "09:00 - 10:30",
+        "descripcion": "Inversores y emprendedores debaten sobre las mejores estrategias para conseguir financiamiento en etapas tempranas.",
+        "speaker": "Por confirmar",
+        "modalidad": "presencial",
+        "linkVirtual": null,
+        "ubicacion": "Auditorio Principal - Huánuco",
+        "lat": -9.9306,
+        "lng": -76.2422,
+        "cupos": 200,
+        "cuposDisponibles": 120
+      },
+      {
+        "id": 202,
+        "titulo": "Pitch de Startups - Ronda 1",
+        "tipo": "pitch",
+        "horario": "11:00 - 13:00",
+        "descripcion": "Las startups seleccionadas presentan sus proyectos ante un jurado de inversores y expertos del ecosistema.",
+        "speaker": "Múltiples emprendedores",
+        "modalidad": "híbrido",
+        "linkVirtual": "https://meet.google.com/placeholder",
+        "ubicacion": "Auditorio Principal - Huánuco",
+        "lat": -9.9306,
+        "lng": -76.2422,
+        "cupos": 200,
+        "cuposDisponibles": 60
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "dia": "Día 3",
+    "fecha": "Miércoles 21 de Junio",
+    "actividades": [
+      {
+        "id": 301,
+        "titulo": "Taller: Introducción al Growth Hacking",
+        "tipo": "taller",
+        "horario": "09:00 - 11:00",
+        "descripcion": "Técnicas de crecimiento acelerado para startups en etapa temprana. Casos prácticos y ejercicios.",
+        "speaker": "Por confirmar",
+        "modalidad": "virtual",
+        "linkVirtual": "https://meet.google.com/placeholder",
+        "ubicacion": null,
+        "lat": null,
+        "lng": null,
+        "cupos": 100,
+        "cuposDisponibles": 45
+      },
+      {
+        "id": 302,
+        "titulo": "Networking: Conecta con inversores",
+        "tipo": "networking",
+        "horario": "15:00 - 17:00",
+        "descripcion": "Sesión de networking estructurado para conectar emprendedores con inversores y mentores del ecosistema.",
+        "speaker": null,
+        "modalidad": "presencial",
+        "linkVirtual": null,
+        "ubicacion": "Zona de Networking - Huánuco",
+        "lat": -9.9306,
+        "lng": -76.2422,
+        "cupos": 80,
+        "cuposDisponibles": 30
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "dia": "Día 4",
+    "fecha": "Jueves 22 de Junio",
+    "actividades": [
+      {
+        "id": 401,
+        "titulo": "Gran Final: Pitch de Startups",
+        "tipo": "pitch",
+        "horario": "09:00 - 12:00",
+        "descripcion": "La gran final del concurso de pitches. Las mejores startups compiten por premios y oportunidades de inversión.",
+        "speaker": "Múltiples emprendedores",
+        "modalidad": "híbrido",
+        "linkVirtual": "https://meet.google.com/placeholder",
+        "ubicacion": "Auditorio Principal - Huánuco",
+        "lat": -9.9306,
+        "lng": -76.2422,
+        "cupos": 300,
+        "cuposDisponibles": 100
+      },
+      {
+        "id": 402,
+        "titulo": "Clausura y premiación",
+        "tipo": "conferencia",
+        "horario": "15:00 - 17:00",
+        "descripcion": "Ceremonia de clausura del Startup Summit. Premiación de las mejores startups y cierre del evento.",
+        "speaker": "Organizadores",
+        "modalidad": "presencial",
+        "linkVirtual": null,
+        "ubicacion": "Auditorio Principal - Huánuco",
+        "lat": -9.9306,
+        "lng": -76.2422,
+        "cupos": 300,
+        "cuposDisponibles": 200
+      }
+    ]
+  }
+]

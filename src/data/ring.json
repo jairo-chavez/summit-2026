@@ -1,0 +1,35 @@
+{
+  "requisitos": [
+    "En etapa inicial con MVP en funcionamiento.",
+    "Que resuelvan problemas relevantes para la región y el país.",
+    "Con tracción en el mercado.",
+    "Con modelos de negocio repetibles, escalables y que generen impacto en la región y el país."
+  ],
+  "beneficios": [
+    "Becas del 50% para el programa Startup Boost Lab.",
+    "Mentorías valorizadas en $200 por B Venture Capital.",
+    "Mentorías valorizadas en $150 por Red de Mentores Incuval Ventures.",
+    "3 Free pass personales por 7 días by SeedSpace.",
+    "Acceso a capacitaciones desarrolladas por la incubadora de empresas."
+  ],
+  "premios": [
+    { "id": 1, "nombre": "Tablet", "descripcion": "Valorizada en S/5000", "icono": "🏆" },
+    { "id": 2, "nombre": "Disco Duro", "descripcion": "1 TB de almacenamiento", "icono": "💾" },
+    { "id": 3, "nombre": "Memoria USB", "descripcion": "Para tus backups y presentaciones", "icono": "💿" }
+  ],
+  "criterios": [
+    { "id": 1, "nombre": "Equipo", "porcentaje": 20 },
+    { "id": 2, "nombre": "Producto", "porcentaje": 25 },
+    { "id": 3, "nombre": "Potencial de Éxito", "porcentaje": 20 },
+    { "id": 4, "nombre": "Impacto", "porcentaje": 20 },
+    { "id": 5, "nombre": "Calidad del Pitch", "porcentaje": 15 }
+  ],
+  "jurados": [
+    { "id": 1, "nombre": "Alessandra Rocio Rivera Liau Hing", "cargo": "Coordinadora de Impacto", "foto": "/jurados/jurado-1.jpg" },
+    { "id": 2, "nombre": "Antonella Puntriano Barrera", "cargo": "Founder de NUO.LAT", "foto": "/jurados/jurado-2.jpg" },
+    { "id": 3, "nombre": "Carlos M Ventura Matos", "cargo": "Especialista en Emprendimiento", "foto": "/jurados/jurado-3.jpg" },
+    { "id": 4, "nombre": "Javier Salinas Malaspina", "cargo": "Director Nacional de Misión 3 - Centro de Emprendimiento e Innovación de la UCV", "foto": "/jurados/jurado-4.jpg" },
+    { "id": 5, "nombre": "Joseph Marcial Luján Carrión", "cargo": "Founder & Director Board de Ecosistema Startup Peruano", "foto": "/jurados/jurado-5.jpg" },
+    { "id": 6, "nombre": "Mitchell Jesús Lázaro Díaz", "cargo": "Mentor en Innovación Abierta y Emprendimiento", "foto": "/jurados/jurado-6.jpg" }
+  ]
+}

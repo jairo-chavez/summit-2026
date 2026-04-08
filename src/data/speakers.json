@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Por confirmar",
+    "cargo": "CEO",
+    "empresa": "Startup Ejemplo",
+    "foto": "https://res.cloudinary.com/danhkmpnp/image/upload/v1773249845/Walter_Castillo_Mentor_hbrp0o.png",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": 2,
+    "nombre": "Por confirmar",
+    "cargo": "Directora de Innovación",
+    "empresa": "Tech Hub Perú",
+    "foto": "/speakers/speaker-2.jpg",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": 3,
+    "nombre": "Por confirmar",
+    "cargo": "Inversionista Angel",
+    "empresa": "Fondo de Inversión Regional",
+    "foto": "/speakers/speaker-3.jpg",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": 4,
+    "nombre": "Por confirmar",
+    "cargo": "Fundador & CTO",
+    "empresa": "Fintech Andina",
+    "foto": "/speakers/speaker-4.jpg",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": 5,
+    "nombre": "Por confirmar",
+    "cargo": "Growth Manager",
+    "empresa": "Scale Up Labs",
+    "foto": "/speakers/speaker-5.jpg",
+    "linkedin": "https://linkedin.com"
+  },
+  {
+    "id": 6,
+    "nombre": "Por confirmar",
+    "cargo": "Director de Aceleración",
+    "empresa": "Startup Perú",
+    "foto": "/speakers/speaker-6.jpg",
+    "linkedin": "https://linkedin.com"
+  }
+]

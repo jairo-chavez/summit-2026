@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "question": "¿Qué es el Startup Summit?",
+    "answer": "El Startup Summit es el evento principal de emprendimiento e innovación dentro del ecosistema Huánuco Tech. Reunimos a emprendedores, inversores, speakers y comunidades tech en un solo lugar."
+  },
+  {
+    "id": 2,
+    "question": "¿Cuándo y dónde se realizará?",
+    "answer": "El Startup Summit se realizará el 22 de junio en la ciudad de Huánuco, Perú. Pronto anunciaremos el lugar exacto del evento."
+  },
+  {
+    "id": 3,
+    "question": "¿El evento es gratuito?",
+    "answer": "Contamos con entradas gratuitas y entradas VIP. Las entradas gratuitas tienen cupos limitados, así que te recomendamos registrarte lo antes posible para asegurar tu lugar."
+  },
+  {
+    "id": 4,
+    "question": "¿Qué actividades habrá en el Summit?",
+    "answer": "El Summit incluye conferencias magistrales, talleres prácticos, pitch de startups, paneles de expertos y espacios de networking con referentes del ecosistema emprendedor regional."
+  },
+  {
+    "id": 5,
+    "question": "¿Habrá certificados de participación?",
+    "answer": "Sí, todos los asistentes registrados recibirán un certificado digital de participación al finalizar el evento."
+  },
+  {
+    "id": 6,
+    "question": "¿Cómo me registro al evento?",
+    "answer": "Puedes registrarte haciendo clic en el botón 'Regístrate' en la parte superior de esta página. El proceso es rápido y solo necesitas tu nombre y correo electrónico."
+  },
+  {
+    "id": 7,
+    "question": "¿El Summit forma parte de Huánuco Tech?",
+    "answer": "Sí, el Startup Summit es uno de los anfitriones del ecosistema Huánuco Tech. Cada anfitrión organiza su propio evento dentro del marco del festival tecnológico de Huánuco."
+  },
+  {
+    "id": 8,
+    "question": "¿Puedo asistir a otros eventos de Huánuco Tech?",
+    "answer": "¡Por supuesto! Huánuco Tech es un ecosistema con múltiples eventos simultáneos. Puedes revisar la agenda completa en la página principal de Huánuco Tech y asistir a los que más te interesen."
+  }
+]
